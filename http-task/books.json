@@ -1,0 +1,30 @@
+[
+  {
+    "id": 2,
+    "title": "JavaScript: The Good Parts",
+    "author": "Douglas Crockford",
+    "price": 300,
+    "available": true
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "price": 450,
+    "available": true,
+    "id": 3
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "price": 450,
+    "available": true,
+    "id": 4
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "price": 450,
+    "available": true,
+    "id": 5
+  }
+]
